@@ -1,6 +1,6 @@
 <div align="center">
   <h1>
-    <img src="assets/brand/rtnote-icon.svg" alt="RTNote logo" width="48" align="absmiddle" /> RTNote
+    <img src="assets/brand/rtnote-icon.svg" alt="RTNote logo" width="48" align="absmiddle" />  RTNote
   </h1>
   <p><b>A rich-text-first, self-hostable notes workspace for web, desktop and mobile.</b></p>
 </div>
